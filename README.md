@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/TarunRangolli26/DSA-Practice/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/TarunRangolli26/DSA-Practice/tree/master/0229-majority-element-ii) |
 ## Hash Table
 |  |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/TarunRangolli26/DSA-Practice/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/TarunRangolli26/DSA-Practice/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
@@ -21,4 +23,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/TarunRangolli26/DSA-Practice/tree/master/0229-majority-element-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/TarunRangolli26/DSA-Practice/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/TarunRangolli26/DSA-Practice/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/TarunRangolli26/DSA-Practice/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
